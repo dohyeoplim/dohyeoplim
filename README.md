@@ -38,7 +38,7 @@ Tech enthusiast who loves building things. Always happy to talk about good food 
 - **Full-Tuition Academic Excellence Scholarship** | 5 consecutive semesters
 - **Modoo Startup Project 2026** | Selected (10.8% acceptance rate), **₩3,000,000**
 - **AICOSS Winter AI Challenge** | 2nd Place, **₩2,000,000**
-- **LIKELION 14th Central Hackathon** | Track Runner-up (out of 128 teams) & Overall Honorable Mention (out of 317 teams), **₩1,500,000**
+- **LIKELION 14th Central Hackathon** | Track Runner-up & Overall Honorable Mention (out of 317 teams), **₩1,500,000**
 - **LIKELION Line 1 Hackathon** | 1st Place (out of 20 teams)
 
 #### Community
