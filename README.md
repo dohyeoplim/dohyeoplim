@@ -24,7 +24,7 @@ Tech enthusiast who loves building things. Always happy to talk about good food 
 - **[jjo](https://github.com/line1thon-jjo/jjo-ios)** | Visual feedback on speaking habits and presentation skills ([App Store](https://apps.apple.com/kr/app/jjo/id6835439317))
 - **[HyCrew](https://github.com/HMG-HyCrew)** | Shared travel memories and expense management ([Demo](https://youtu.be/eryaOaLgImw?si=Vs-o3KIJcW15x7SE))
 - **[WONNIT](https://github.com/GGUNGSIL-WONNIT/WONNIT-iOS)** | Safer peer-to-peer rentals with computer vision. Made the top 2% out of 247 teams!
-- **[MochiCall](https://github.com/Fresh-Mango-Mochi/welfare-call-asr)** | Speech recognition for welfare calls. Won the Grand Prize and ₩2 million at a bootcamp!
+- **[MochiCall](https://github.com/Fresh-Mango-Mochi/welfare-call-asr)** | Speech recognition for welfare calls.
 
 #### Data & Platforms
 
