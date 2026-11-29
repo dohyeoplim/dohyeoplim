@@ -33,6 +33,14 @@ Tech enthusiast who loves building things. Always happy to talk about good food 
 - **[DriverNet](https://github.com/DriverNet-Project/DriverNet)** | Driver behavior detection with computer vision. My entry for a departmental Kaggle competition
 - **[moracano](https://github.com/junction-catalyst)** | A new data platform for preserving regional dialects. Built at JunctionX Korea 2026
 
+#### Honors & Awards
+
+- **Full-Tuition Academic Excellence Scholarship** | 5 consecutive semesters
+- **Modoo Startup Project 2026** | Selected (10.8% acceptance rate), **₩3,000,000**
+- **AICOSS Winter AI Challenge** | 2nd Place, **₩2,000,000**
+- **LIKELION 14th Central Hackathon** | Track Runner-up (out of 128 teams) & Overall Honorable Mention (out of 317 teams), **₩1,500,000**
+- **LIKELION Line 1 Hackathon** | 1st Place (out of 20 teams)
+
 #### Community
 
 - **LIKELION University** | 13th Member, 14th Vice President
