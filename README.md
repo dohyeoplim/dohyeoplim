@@ -21,7 +21,7 @@ Tech enthusiast who loves building things. Always happy to talk about good food 
 #### Apps & Services
 
 - **[Collog](https://github.com/Collog-App)** | Family wellness insights from everyday voice conversations ([App Store](https://apps.apple.com/kr/app/%EC%BD%9C%EB%A1%9D/id6802965880))
-- **[jjo](https://github.com/line1thon-jjo/jjo-ios)** | Visual feedback on speaking habits and presentation skills ([App Store](https://apps.apple.com/kr/app/jjo/id6835439317))
+- **[jjo](https://github.com/line1thon-jjo)** | Visual feedback on speaking habits and presentation skills ([App Store](https://apps.apple.com/kr/app/jjo/id6835439317))
 - **[HyCrew](https://github.com/HMG-HyCrew)** | Shared travel memories and expense management ([Demo](https://youtu.be/eryaOaLgImw?si=Vs-o3KIJcW15x7SE))
 - **[WONNIT](https://github.com/GGUNGSIL-WONNIT/WONNIT-iOS)** | Safer peer-to-peer rentals with computer vision. Made the top 2% out of 247 teams!
 - **[MochiCall](https://github.com/Fresh-Mango-Mochi/welfare-call-asr)** | Speech recognition for welfare calls.
